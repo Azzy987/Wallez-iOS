@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>447050520286-j3opun8pogjdom18mvoks9f3ia9f7b0f.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.447050520286-j3opun8pogjdom18mvoks9f3ia9f7b0f</string>
+	<key>API_KEY</key>
+	<string>AIzaSyDM5RrrbXYIXCrRyfgipcw49ke5C0WTdgM</string>
+	<key>GCM_SENDER_ID</key>
+	<string>447050520286</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.droidates.Wallez</string>
+	<key>PROJECT_ID</key>
+	<string>wallez</string>
+	<key>STORAGE_BUCKET</key>
+	<string>wallez.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:447050520286:ios:162ac87fe141590499144f</string>
+</dict>
+</plist>

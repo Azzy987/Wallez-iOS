@@ -1,0 +1,893 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		256BE9D92F5AB63B00BE79A5 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = 256BE9D82F5AB63B00BE79A5 /* RevenueCat */; };
+		256BE9DB2F5AB63B00BE79A5 /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = 256BE9DA2F5AB63B00BE79A5 /* RevenueCatUI */; };
+		25D180972E6C4EA100F350F5 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 25D180962E6C4EA100F350F5 /* GoogleSignIn */; };
+		25D180992E6C4EA100F350F5 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 25D180982E6C4EA100F350F5 /* GoogleSignInSwift */; };
+		25E487A12E5B50FA001B97D6 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = 25E487A02E5B50FA001B97D6 /* GoogleMobileAds */; };
+		25E487AF2E5B918F001B97D6 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 25E487AE2E5B918F001B97D6 /* FirebaseAnalytics */; };
+		25E487B12E5B918F001B97D6 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 25E487B02E5B918F001B97D6 /* FirebaseAuth */; };
+		25E487B32E5B918F001B97D6 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 25E487B22E5B918F001B97D6 /* FirebaseCore */; };
+		25E487B52E5B918F001B97D6 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 25E487B42E5B918F001B97D6 /* FirebaseFirestore */; };
+		25E487B72E5B918F001B97D6 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = 25E487B62E5B918F001B97D6 /* FirebaseMessaging */; };
+		25WIDGETEXT0042FC9A4B00496FC2 /* WallezWidgetsExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 25WIDGETEXT0012FC9A4B00496FC2 /* WallezWidgetsExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		258859AC2FC9A4B100496FC2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 258859962FC9A4AF00496FC2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2588599D2FC9A4AF00496FC2;
+			remoteInfo = Wallez;
+		};
+		258859B62FC9A4B100496FC2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 258859962FC9A4AF00496FC2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2588599D2FC9A4AF00496FC2;
+			remoteInfo = Wallez;
+		};
+		25WIDGETEXT0062FC9A4B00496FC2 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 258859962FC9A4AF00496FC2 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 25WIDGETEXT0032FC9A4B00496FC2;
+			remoteInfo = WallezWidgetsExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		25WIDGETEXT0052FC9A4B00496FC2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				25WIDGETEXT0042FC9A4B00496FC2 /* WallezWidgetsExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		2588599E2FC9A4AF00496FC2 /* Wallez.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wallez.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		258859AB2FC9A4B100496FC2 /* WallezTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WallezTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		258859B52FC9A4B100496FC2 /* WallezUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WallezUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		25WIDGETEXT0012FC9A4B00496FC2 /* WallezWidgetsExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = WallezWidgetsExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		25WALLEZ1F2E1D4602000804EF /* Exceptions for "Wallez" folder in "Wallez" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 2588599D2FC9A4AF00496FC2 /* Wallez */;
+		};
+		25WIDGETEXT00E2FC9A4B00496FC2 /* Exceptions for "WallezWidgets" folder in "WallezWidgetsExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 25WIDGETEXT0032FC9A4B00496FC2 /* WallezWidgetsExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		258859A02FC9A4AF00496FC2 /* Wallez */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				25WALLEZ1F2E1D4602000804EF /* Exceptions for "Wallez" folder in "Wallez" target */,
+			);
+			path = Wallez;
+			sourceTree = "<group>";
+		};
+		258859AE2FC9A4B100496FC2 /* WallezTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WallezTests;
+			sourceTree = "<group>";
+		};
+		258859B82FC9A4B100496FC2 /* WallezUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WallezUITests;
+			sourceTree = "<group>";
+		};
+		25WIDGETEXT0022FC9A4B00496FC2 /* WallezWidgets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				25WIDGETEXT00E2FC9A4B00496FC2 /* Exceptions for "WallezWidgets" folder in "WallezWidgetsExtension" target */,
+			);
+			path = WallezWidgets;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2588599B2FC9A4AF00496FC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25E487B72E5B918F001B97D6 /* FirebaseMessaging in Frameworks */,
+				25E487AF2E5B918F001B97D6 /* FirebaseAnalytics in Frameworks */,
+				25E487B12E5B918F001B97D6 /* FirebaseAuth in Frameworks */,
+				25D180992E6C4EA100F350F5 /* GoogleSignInSwift in Frameworks */,
+				25E487B32E5B918F001B97D6 /* FirebaseCore in Frameworks */,
+				256BE9D92F5AB63B00BE79A5 /* RevenueCat in Frameworks */,
+				25E487B52E5B918F001B97D6 /* FirebaseFirestore in Frameworks */,
+				25E487A12E5B50FA001B97D6 /* GoogleMobileAds in Frameworks */,
+				256BE9DB2F5AB63B00BE79A5 /* RevenueCatUI in Frameworks */,
+				25D180972E6C4EA100F350F5 /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		258859A82FC9A4B100496FC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		258859B22FC9A4B100496FC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25WIDGETEXT0092FC9A4B00496FC2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		258859952FC9A4AF00496FC2 = {
+			isa = PBXGroup;
+			children = (
+				258859A02FC9A4AF00496FC2 /* Wallez */,
+				25WIDGETEXT0022FC9A4B00496FC2 /* WallezWidgets */,
+				258859AE2FC9A4B100496FC2 /* WallezTests */,
+				258859B82FC9A4B100496FC2 /* WallezUITests */,
+				2588599F2FC9A4AF00496FC2 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2588599F2FC9A4AF00496FC2 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2588599E2FC9A4AF00496FC2 /* Wallez.app */,
+				25WIDGETEXT0012FC9A4B00496FC2 /* WallezWidgetsExtension.appex */,
+				258859AB2FC9A4B100496FC2 /* WallezTests.xctest */,
+				258859B52FC9A4B100496FC2 /* WallezUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2588599D2FC9A4AF00496FC2 /* Wallez */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 258859BF2FC9A4B100496FC2 /* Build configuration list for PBXNativeTarget "Wallez" */;
+			buildPhases = (
+				2588599A2FC9A4AF00496FC2 /* Sources */,
+				2588599B2FC9A4AF00496FC2 /* Frameworks */,
+				2588599C2FC9A4AF00496FC2 /* Resources */,
+				25WIDGETEXT0052FC9A4B00496FC2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				25WIDGETEXT0072FC9A4B00496FC2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				258859A02FC9A4AF00496FC2 /* Wallez */,
+			);
+			name = Wallez;
+			packageProductDependencies = (
+				25E487A02E5B50FA001B97D6 /* GoogleMobileAds */,
+				25E487AE2E5B918F001B97D6 /* FirebaseAnalytics */,
+				25E487B02E5B918F001B97D6 /* FirebaseAuth */,
+				25E487B22E5B918F001B97D6 /* FirebaseCore */,
+				25E487B42E5B918F001B97D6 /* FirebaseFirestore */,
+				25E487B62E5B918F001B97D6 /* FirebaseMessaging */,
+				25D180962E6C4EA100F350F5 /* GoogleSignIn */,
+				25D180982E6C4EA100F350F5 /* GoogleSignInSwift */,
+				256BE9D82F5AB63B00BE79A5 /* RevenueCat */,
+				256BE9DA2F5AB63B00BE79A5 /* RevenueCatUI */,
+			);
+			productName = Wallez;
+			productReference = 2588599E2FC9A4AF00496FC2 /* Wallez.app */;
+			productType = "com.apple.product-type.application";
+		};
+		258859AA2FC9A4B100496FC2 /* WallezTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 258859C22FC9A4B100496FC2 /* Build configuration list for PBXNativeTarget "WallezTests" */;
+			buildPhases = (
+				258859A72FC9A4B100496FC2 /* Sources */,
+				258859A82FC9A4B100496FC2 /* Frameworks */,
+				258859A92FC9A4B100496FC2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				258859AD2FC9A4B100496FC2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				258859AE2FC9A4B100496FC2 /* WallezTests */,
+			);
+			name = WallezTests;
+			packageProductDependencies = (
+			);
+			productName = WallezTests;
+			productReference = 258859AB2FC9A4B100496FC2 /* WallezTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		258859B42FC9A4B100496FC2 /* WallezUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 258859C52FC9A4B100496FC2 /* Build configuration list for PBXNativeTarget "WallezUITests" */;
+			buildPhases = (
+				258859B12FC9A4B100496FC2 /* Sources */,
+				258859B22FC9A4B100496FC2 /* Frameworks */,
+				258859B32FC9A4B100496FC2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				258859B72FC9A4B100496FC2 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				258859B82FC9A4B100496FC2 /* WallezUITests */,
+			);
+			name = WallezUITests;
+			packageProductDependencies = (
+			);
+			productName = WallezUITests;
+			productReference = 258859B52FC9A4B100496FC2 /* WallezUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		25WIDGETEXT0032FC9A4B00496FC2 /* WallezWidgetsExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25WIDGETEXT00B2FC9A4B00496FC2 /* Build configuration list for PBXNativeTarget "WallezWidgetsExtension" */;
+			buildPhases = (
+				25WIDGETEXT0082FC9A4B00496FC2 /* Sources */,
+				25WIDGETEXT0092FC9A4B00496FC2 /* Frameworks */,
+				25WIDGETEXT00A2FC9A4B00496FC2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				25WIDGETEXT0022FC9A4B00496FC2 /* WallezWidgets */,
+			);
+			name = WallezWidgetsExtension;
+			packageProductDependencies = (
+			);
+			productName = WallezWidgetsExtension;
+			productReference = 25WIDGETEXT0012FC9A4B00496FC2 /* WallezWidgetsExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		258859962FC9A4AF00496FC2 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					2588599D2FC9A4AF00496FC2 = {
+						CreatedOnToolsVersion = 26.3;
+						SystemCapabilities = {
+							com.apple.InAppPurchase = {
+								enabled = 1;
+							};
+						};
+					};
+					258859AA2FC9A4B100496FC2 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 2588599D2FC9A4AF00496FC2;
+					};
+					258859B42FC9A4B100496FC2 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 2588599D2FC9A4AF00496FC2;
+					};
+					25WIDGETEXT0032FC9A4B00496FC2 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+				};
+			};
+			buildConfigurationList = 258859992FC9A4AF00496FC2 /* Build configuration list for PBXProject "Wallez" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 258859952FC9A4AF00496FC2;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				25E4879F2E5B50FA001B97D6 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+				25E487AD2E5B918F001B97D6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				25D180952E6C4EA100F350F5 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				256BE9D72F5AB63B00BE79A5 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2588599F2FC9A4AF00496FC2 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2588599D2FC9A4AF00496FC2 /* Wallez */,
+				25WIDGETEXT0032FC9A4B00496FC2 /* WallezWidgetsExtension */,
+				258859AA2FC9A4B100496FC2 /* WallezTests */,
+				258859B42FC9A4B100496FC2 /* WallezUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2588599C2FC9A4AF00496FC2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		258859A92FC9A4B100496FC2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		258859B32FC9A4B100496FC2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25WIDGETEXT00A2FC9A4B00496FC2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2588599A2FC9A4AF00496FC2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		258859A72FC9A4B100496FC2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		258859B12FC9A4B100496FC2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25WIDGETEXT0082FC9A4B00496FC2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		258859AD2FC9A4B100496FC2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2588599D2FC9A4AF00496FC2 /* Wallez */;
+			targetProxy = 258859AC2FC9A4B100496FC2 /* PBXContainerItemProxy */;
+		};
+		258859B72FC9A4B100496FC2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 2588599D2FC9A4AF00496FC2 /* Wallez */;
+			targetProxy = 258859B62FC9A4B100496FC2 /* PBXContainerItemProxy */;
+		};
+		25WIDGETEXT0072FC9A4B00496FC2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 25WIDGETEXT0032FC9A4B00496FC2 /* WallezWidgetsExtension */;
+			targetProxy = 25WIDGETEXT0062FC9A4B00496FC2 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		258859BD2FC9A4B100496FC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		258859BE2FC9A4B100496FC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		258859C02FC9A4B100496FC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Wallez/Wallez.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Wallez/Preview Content\"";
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Wallez/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app needs access to save downloaded wallpapers to your Photos library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app needs access to save downloaded wallpapers to your Photos library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.Wallez;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		258859C12FC9A4B100496FC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Wallez/Wallez.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Wallez/Preview Content\"";
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Wallez/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "This app needs access to save downloaded wallpapers to your Photos library.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app needs access to save downloaded wallpapers to your Photos library.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.Wallez;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		258859C32FC9A4B100496FC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.WallezTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wallez.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Wallez";
+			};
+			name = Debug;
+		};
+		258859C42FC9A4B100496FC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.WallezTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wallez.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Wallez";
+			};
+			name = Release;
+		};
+		258859C62FC9A4B100496FC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.WallezUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Wallez;
+			};
+			name = Debug;
+		};
+		258859C72FC9A4B100496FC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.WallezUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Wallez;
+			};
+			name = Release;
+		};
+		25WIDGETEXT00C2FC9A4B00496FC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WallezWidgets/WallezWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WallezWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Wallez Widgets";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.Wallez.WallezWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		25WIDGETEXT00D2FC9A4B00496FC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = WallezWidgets/WallezWidgets.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = N2MS5KVQR7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = WallezWidgets/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Wallez Widgets";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.droidates.Wallez.WallezWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		258859992FC9A4AF00496FC2 /* Build configuration list for PBXProject "Wallez" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				258859BD2FC9A4B100496FC2 /* Debug */,
+				258859BE2FC9A4B100496FC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		258859BF2FC9A4B100496FC2 /* Build configuration list for PBXNativeTarget "Wallez" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				258859C02FC9A4B100496FC2 /* Debug */,
+				258859C12FC9A4B100496FC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		258859C22FC9A4B100496FC2 /* Build configuration list for PBXNativeTarget "WallezTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				258859C32FC9A4B100496FC2 /* Debug */,
+				258859C42FC9A4B100496FC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		258859C52FC9A4B100496FC2 /* Build configuration list for PBXNativeTarget "WallezUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				258859C62FC9A4B100496FC2 /* Debug */,
+				258859C72FC9A4B100496FC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		25WIDGETEXT00B2FC9A4B00496FC2 /* Build configuration list for PBXNativeTarget "WallezWidgetsExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25WIDGETEXT00C2FC9A4B00496FC2 /* Debug */,
+				25WIDGETEXT00D2FC9A4B00496FC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		256BE9D72F5AB63B00BE79A5 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios-spm.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.60.0;
+			};
+		};
+		25D180952E6C4EA100F350F5 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = revision;
+				revision = 197d23b25b2998fea4b9a584b9ba9d3929440f0f;
+			};
+		};
+		25E4879F2E5B50FA001B97D6 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.9.0;
+			};
+		};
+		25E487AD2E5B918F001B97D6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		256BE9D82F5AB63B00BE79A5 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 256BE9D72F5AB63B00BE79A5 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCat;
+		};
+		256BE9DA2F5AB63B00BE79A5 /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 256BE9D72F5AB63B00BE79A5 /* XCRemoteSwiftPackageReference "purchases-ios-spm" */;
+			productName = RevenueCatUI;
+		};
+		25D180962E6C4EA100F350F5 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25D180952E6C4EA100F350F5 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		25D180982E6C4EA100F350F5 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25D180952E6C4EA100F350F5 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		25E487A02E5B50FA001B97D6 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25E4879F2E5B50FA001B97D6 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		25E487AE2E5B918F001B97D6 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25E487AD2E5B918F001B97D6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		25E487B02E5B918F001B97D6 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25E487AD2E5B918F001B97D6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		25E487B22E5B918F001B97D6 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25E487AD2E5B918F001B97D6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		25E487B42E5B918F001B97D6 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25E487AD2E5B918F001B97D6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		25E487B62E5B918F001B97D6 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 25E487AD2E5B918F001B97D6 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 258859962FC9A4AF00496FC2 /* Project object */;
+}
